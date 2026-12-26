@@ -1,0 +1,11 @@
+name: build
+on: [push, pull_request]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 build.py
+      - run: node --check dist/check.js
+      - uses: actions/upload-artifact@v4
+        with: {name: kilic-ve-sacma, path: dist/index.html}

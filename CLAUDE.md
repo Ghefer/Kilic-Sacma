@@ -1,0 +1,3 @@
+- Oyun kodunu `src/index.html` içinde değiştir; `@@...@@` yer tutucuları `assets/` dosyalarıdır.
+- Her değişiklikten sonra `python3 build.py && node --check dist/check.js` çalıştır.
+- Her değişikliği CHANGELOG.md'ye yaz ve ayrı, açıklayıcı bir commit yap.
